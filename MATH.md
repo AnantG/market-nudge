@@ -74,7 +74,7 @@ Here the true chance can also be found exactly. This is Kimura's 1962 result for
 q(p) = \frac{\int_0^p e^{2s z(1-z)}\,dz}{\int_0^1 e^{2s z(1-z)}\,dz}.
 ```
 
-**C. Disagreement.** In Ottaviani and Sørensen (2015), traders start with different beliefs and limited money, so the price doesn't move as far as it should when news arrives. My small-$c$ version of their model is
+**C. Disagreement.** In Ottaviani and Sørensen (2015), traders start with different beliefs and limited money, so the price doesn't move as far as it should when news arrives. My version of their model, for small $c$, is
 
 ```math
 \mu_C = \lambda\,c\,p(1-p), \qquad m_C \approx -c\,p(1-p),
@@ -84,7 +84,7 @@ where the sign of $c$ depends on which way the early news pushed.
 
 ![Mispricing from locked-up money and longshot chasing](figures/fig3_fingerprints.png)
 
-*Mispricing for $r$ = 4% a year and $s=1$. These values are only for illustration and aren't fitted to anything.*
+*Mispricing for an interest rate of 4% a year and a longshot strength of 1. These values are only for illustration and aren't fitted to anything.*
 
 ## 5. The wait and the report
 
