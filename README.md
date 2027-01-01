@@ -92,8 +92,6 @@ python3 scripts/theory_checks.py
 
 Anant Grover
 
-**AI use:** I used Claude, an AI assistant, for much of the code, the math checks and the writing. I chose the question and the direction, and I'm responsible for what's here.
-
 ## License
 
 - **Code:** [MIT](LICENSE)
